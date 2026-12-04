@@ -27,4 +27,4 @@
 - [x] **Desafio 1:** 
 - [x] **Desafio 2:** 
 - [x] **Desafio 3:** 
-- [ ] **Desafio 4:** 
+- [x] **Desafio 4:** 

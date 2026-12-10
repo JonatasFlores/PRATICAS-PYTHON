@@ -29,6 +29,6 @@
 ### Lista de Desafios
 
 - [x] **Desafio 1:** 
-- [ ] **Desafio 2:** 
+- [x] **Desafio 2:** 
 - [ ] **Desafio 3:** 
 - [ ] **Desafio 4:** 

@@ -1,6 +1,6 @@
 # Práticas de Python
 
-    Este repositório contém meus estudos sobre fundamentos da linguagem Python, focando em lógica de programação e resolução de desafios proposto na carreira análise de dados da Alura.
+    Este repositório contém meus estudos sobre fundamentos da linguagem Python, focando em lógica de programação e resolução de desafios.
     Cada pasta possui um README leia para entender a organização bem como o exercício
     
 ## Conteúdos 
